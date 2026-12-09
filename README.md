@@ -1,23 +1,17 @@
 # MiSalud
 
-MiSalud es un prototipo web desarrollado para el ramo de Modelamiento de Ingeniería Civil Informática en la Universidad del Bío-Bío. Reúne en un solo lugar las citas, los medicamentos y los exámenes de un grupo familiar.
+MiSalud empezó como un proyecto para el ramo de Modelamiento en Ingeniería Civil Informática en la Universidad del Bío-Bío. La idea era tener en un solo lugar las citas, los exámenes y los horarios de medicamentos de una familia.
 
-## Cómo probarlo
+Algo que quise mejorar fue la forma de navegar. Ahora puedes elegir a un integrante desde el inicio y ver su historial y sus pendientes sin tener que buscar entre los registros de toda la familia.
 
-1. Descarga el repositorio y abre `index.html` en tu navegador.
-2. Pulsa **Probar demo** para entrar al panel con datos ficticios.
-3. Selecciona un integrante y explora su agenda e historial. Usa **Exportar PDF** para elegir un integrante y un período.
+**[Probar MiSalud](https://roddry-byte.github.io/MiSalud/)**
 
-La demo vuelve a sus datos iniciales cada vez que ingresas. La exportación a PDF requiere conexión a internet para cargar jsPDF.
+Al abrir el sitio, pulsa **Probar demo**. Ya vienen cargados datos de ejemplo y puedes recorrer la aplicación sin crear una cuenta.
 
-## Funciones
+## Qué puedes hacer
 
-- Registro y edición de citas médicas, medicamentos y exámenes asociados a un integrante de la familia.
-- Vista familiar con selección por integrante y próximas citas.
-- Historial cronológico con búsqueda y filtros por integrante, fecha y tipo de registro.
-- Agenda diaria con citas y tomas programadas. Cada toma se puede marcar como tomada u omitida y volver a dejar pendiente.
-- PDF por integrante o grupo familiar, con fechas opcionales. El informe incluye los medicamentos cuya vigencia coincide con el período y las tomas que se registraron en él.
+- Revisar las próximas citas y marcar las tomas de medicamentos en la agenda.
+- Buscar citas, exámenes y medicamentos en el historial por integrante y fecha.
+- Descargar un PDF de una persona o de toda la familia para el período que elijas.
 
-## Tecnologías y alcance
-
-HTML, CSS y JavaScript, con jsPDF para generar el informe. El registro y el inicio de sesión se simulan en el navegador mediante `localStorage`. Usa datos ficticios y contraseñas de prueba al explorar el prototipo.
+El proyecto está hecho con HTML, CSS y JavaScript. Los datos se guardan en el navegador con `localStorage` y el PDF se genera con jsPDF. Para probarlo, usa datos ficticios.
